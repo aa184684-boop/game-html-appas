@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ألعاب العالم المفتوح</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #222;
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .games-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .game-card {
+            background: #1e1e1e;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .game-card:hover {
+            transform: scale(1.03);
+            background: #272727;
+        }
+
+        .game-card img {
+            width: 100%;
+            border-radius: 10px;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .price {
+            color: #00ff99;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .buy-btn {
+            background: #00c3ff;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #0088cc;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 25px auto;
+            padding: 12px 22px;
+            background: #ff4d4d;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #cc0000;
+        }
+    </style>
+</head>
+<body>
+
+<header>🌍 ألعاب العالم المفتوح</header>
+
+<div class="games-container">
+
+    <!-- اللعبة 1 -->
+    <div class="game-card">
+        <img src="gta v.jpg" alt="GTA V">
+        <h2>GTA V</h2>
+        <p>لعبة عالم مفتوح ضخمة، مهمات، أونلاين، سيارات، وعالم مليء بالحرية والإثارة.</p>
+        <div class="price">السعر: 20$</div>
+        <button class="buy-btn">شراء الآن</button>
+    </div>
+
+    <!-- اللعبة 2 -->
+    <div class="game-card">
+        <img src="RDR2.jpg" alt="Red Dead Redemption 2">
+        <h2>Red Dead Redemption 2</h2>
+        <p>أفضل ألعاب الغرب الأمريكي، عالم واقعي جداً، قصة قوية ورسومات مذهلة.</p>
+        <div class="price">السعر: 30$</div>
+        <button class="buy-btn">شراء الآن</button>
+    </div>
+
+    <!-- اللعبة 3 -->
+    <div class="game-card">
+        <img src="A C V.jpg" alt="Assassin's Creed Valhalla">
+        <h2>Assassin's Creed Valhalla</h2>
+        <p>عالم مفتوح بفترة الفايكنغ، قتال، استكشاف، ومهمات ضخمة ومتنوعة.</p>
+        <div class="price">السعر: 25$</div>
+        <button class="buy-btn">شراء الآن</button>
+    </div>
+
+    <!-- اللعبة 4 -->
+    <div class="game-card">
+        <img src="ZILDA.jpg" alt="Zelda: Breath of the Wild">
+        <h2>Zelda: Breath of the Wild</h2>
+        <p>واحدة من أفضل ألعاب الاستكشاف، عالم مفتوح جميل مليء بالألغاز والمغامرات.</p>
+        <div class="price">السعر: 35$</div>
+        <button class="buy-btn">شراء الآن</button>
+    </div>
+
+</div>
+
+<a href="main.html" class="back-btn">الرجوع للصفحة الرئيسية</a>
+
+</body>
+</html>
